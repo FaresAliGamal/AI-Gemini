@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+RVC/
+T-GO/
+*.zip
+.DS_Store
+
+# Backups and weights
+RVC_Environment_Backup/
+RVC_Models_Backup/
+.buildozer/
+bin/
+*.apk
